@@ -4,7 +4,7 @@ Aplikacja ma za zadanie ukazać (smutną) prawdę o stanie środowiska, w który
 
 |||
 | ---- | ---- |
-| [[img/Smog-guide-MainPage.jpg]] | Po uruchomieniu aplikacji powita nas następujący ekran: <br /> 1. porównywanie stanu środowiska ([skok](instrukcja#porownanie), <br /> 2. wybór miejsca, dla którego app ma pokazać dane (]skok](instrukcja#menuFav)), <br /> 3. przejście do krótkiej informacji o programie, <br /> 4. przejście do strony Ustawień ([skok](instrukcja#ustawienia))<br /> Aby skorzystać z aplikacji, należy przy pierwszym uruchomieniu przejść do Ustawień. <br /> Przy kolejnych uruchomieniach app na ekranie mogą pojawić się zapamiętane dane.|
+| [[img/Smog-guide-MainPage.jpg]] | Po uruchomieniu aplikacji powita nas następujący ekran: <ol> <li> 1. porównywanie stanu środowiska ([skok](instrukcja#porownanie), <br /> 2. wybór miejsca, dla którego app ma pokazać dane (]skok](instrukcja#menuFav)), <br /> 3. przejście do krótkiej informacji o programie, <br /> 4. przejście do strony Ustawień ([skok](instrukcja#ustawienia))</ol><br /> Aby skorzystać z aplikacji, należy przy pierwszym uruchomieniu przejść do Ustawień. <br /> Przy kolejnych uruchomieniach app na ekranie mogą pojawić się zapamiętane dane.|
 
 ### ustawienia
 
