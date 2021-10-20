@@ -44,16 +44,14 @@ Aplikacja ma za zadanie ukazać (smutną) prawdę o stanie środowiska, w który
 
 |||
 | ---- | ---- |
-| [[img/Smog-guide-map.jpg]] |  <td > 
- Wybór lokalizacji z mapy - dostępne tylko pod Windows. <ol> <li>Aby wskazać aplikacji żądaną pozycję, należy dłużej na niej przytrzymać palec. </ol>|
+| [[img/Smog-guide-map.jpg]] | Wybór lokalizacji z mapy - dostępne tylko pod Windows. <ol> <li>Aby wskazać aplikacji żądaną pozycję, należy dłużej na niej przytrzymać palec. </ol>|
 
 ### MainPage
 
 |||
 | ---- | ---- |
 | [[img/Smog-guide-mainPage-loading.jpg]] |   Po wybraniu pozycji, aplikacja zacznie wczytywać dane, pokazując w trakcie dane cząstkowe (lista aktualizowana jest po wczytaniu danych z każdego źródła). <ol> <li>ProgressRing pokazuje, że aplikacja jest w trakcie ściągania danych. |
-| [[img/Smog-guide-mainpage-alerts.jpg]] |   Po wczytaniu wszystkich danych, zostaną one przefiltrowane (zostaną tylko dane z najbliższego sensora w danym źródle). Każdy pomiar ma swój wiersz, z następującymi elementami: <ol> <li>nazwa mierzonego parametru <li>zmierzona wartość <li>źródło danych
-<li>odległość od czujnika <li>czasem pojawi się także oznaczenie przekroczenia norm (jeden, dwa lub trzy wykrzykniki; analogicznie do ustawiania poziomu powiadamiania w [Ustawieniach](instrukcja#ustawienia)). </ol>|
+| [[img/Smog-guide-mainpage-alerts.jpg]] |   Po wczytaniu wszystkich danych, zostaną one przefiltrowane (zostaną tylko dane z najbliższego sensora w danym źródle). Każdy pomiar ma swój wiersz, z następującymi elementami: <ol> <li>nazwa mierzonego parametru <li>zmierzona wartość <li>źródło danych <li>odległość od czujnika <li>czasem pojawi się także oznaczenie przekroczenia norm (jeden, dwa lub trzy wykrzykniki; analogicznie do ustawiania poziomu powiadamiania w [Ustawieniach](instrukcja#ustawienia)). </ol>|
 | [[img/Smog-guide-mainpage-menuitem.jpg]] |  Z każdym wierszem związane jest menu kontekstowe: <ol> <li>pokazanie szczegółów (dokładniejszych danych) o pomiarze, <li>utworzenie aktywnej flizy z danym pomiarem (tylko pod Windows) </ol>  Podwójne dotknięcie wiersza jest tożsame z wybraniem z menu żądania pokazania szczegółów (dla Android, jest to jedyna możliwość ich zobaczenia).|
 
 ### Tiles
@@ -68,8 +66,7 @@ Aplikacja ma za zadanie ukazać (smutną) prawdę o stanie środowiska, w który
 
 |||
 | ---- | ---- |
-| [[img/Smog-guide-mainpage-details-1.jpg]] |  Najprostsza wersja okienka szczegółów związana jest z danymi Foreca, jednak struktura jest zawsze taka sama: <ol> <li>informacja o źródle danych, <li>informacja dodatkowa (tu: wskazanie miejsca, gdzie panuje rekordowa temperatura), <li>dane pomiaru,
-<li>przycisk kopiowania pokazanej treści do Clipboard, <li>zamknięcie okienka. </ol>|
+| [[img/Smog-guide-mainpage-details-1.jpg]] |  Najprostsza wersja okienka szczegółów związana jest z danymi Foreca, jednak struktura jest zawsze taka sama: <ol> <li>informacja o źródle danych, <li>informacja dodatkowa (tu: wskazanie miejsca, gdzie panuje rekordowa temperatura), <li>dane pomiaru, <li>przycisk kopiowania pokazanej treści do Clipboard, <li>zamknięcie okienka. </ol>|
 | [[img/Smog-guide-mainpage-details-2.jpg]] |  Bardziej skomplikowane dane pokazywane są np. przy źródle Airly: <ol> <li>informacja o źródle danych i czujniku, z którego pochodzą dane, <li>informacja adresowa, oraz odległość do czujnika, <li>dane pomiaru (godzina, pomiar i aktualna wartość), <li>przeliczona przez aplikację wilgotność względna w pomieszczeniu (zob. dokładniejszy opis powyżej). Do wyliczenia wykorzystywane są dane Airly (temperatura oraz wilgotność zewnętrzna) oraz dane z Ustawień (kubatura pomieszczenia i zakładana temperatura). </ol> | 
 | [[img/Smog-guide-mainpage-details-5.jpg]] | Czasem wraz z aktualnymi danymi możemy zobaczyć jaki poziom jest normalny, a jaki - ponad, bądź poniżej normy. Aplikacja korzysta z tych danych przy pokazywaniu powiadomień, przy rzekach będzie to: jeden wykrzyknik przy poziomie wody niskim oraz ostrzegawczym, a więcej wykrzykników przy przekroczeniu stanu alarmowego. |
 | [[img/Smog-guide-mainpage-details-4.jpg]] |  Gdy dany pomiar ma określone przez WHO/EU limity, są one zaprezentowane wraz z danymi.|
