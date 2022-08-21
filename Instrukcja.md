@@ -24,28 +24,10 @@ Aplikacja ma za zadanie ukazać (smutną) prawdę o stanie środowiska, w który
 
 |||
 | ---- | ---- |
-| [[img/Smog-guide-Src-0.jpg]] | Aplikacja zbiera dane z wielu różnych serwisów, jednak domyślnie są one powyłączane. Należy świadomie włączyć to, co nas interesuje - oszczędzając w ten sposób zarówno akumulator w telefonie, jak i transfer danych.
- <p>Zacznijmy od wskazania interesującego nas obszaru - np. wybór "Europa" spowoduje pokazanie tylko tych Źródeł (serwisów), które udostępniają dane dla całej Europy (a nie pokaże Źródeł które potrafią pokazać dane jedynie dla Polski).
- <p>W opisie każdego źródła podane jest: <ul><li>informacja o typie danych (pomiarach) jakich możemy z tego źródła oczekiwać, <li>ewentualna uwaga że źródło nie jest sprawdzane podczas pracy w tle (domyślnie: jest), <li>ewentualna uwaga że źródło nie jest wykorzystywane przy porównaniach (domyślnie: jest), <li>przy typie danych (pomiarze) może pojawić się informacja, że pomiar może wygenerować powiadomienia (np. o przekroczeniu norm). </ul> |
-
-
-| [[img/Smog-guide-Src-1-basic.jpg]] |
- Większość źródeł prezentowane jest na tej stronie w następującym układzie:
-<ol>
-<li>Nazwa źródła (na ekranie głównym może być prezentowana później w wersji skróconej)
-<li>Link do informacji o źródle (na serwerze źródła)
-<li>Włączenie/wyłączenie danego źródła |
-</ol>
-|
-
-| [[img/Smog-guide-Src-2-withAPIkey.jpg]] |
- Niektóre źródła wymagają uzyskania tzw. API key.
-<ol>
-<li>Pole do wpisania API key
-<li>Link prowadzący do strony pozwalającej uzyskać taki API key
-</ol>
-
- Niektóre źródła, które będą omówione oddzielnie, pozwalają na dokładniejsze konfigurowanie.
+| [[img/Smog-guide-Src-0.jpg]] | Aplikacja zbiera dane z wielu różnych serwisów, jednak domyślnie są one powyłączane. Należy świadomie włączyć to, co nas interesuje - oszczędzając w ten sposób zarówno akumulator w telefonie, jak i transfer danych.  <p>Zacznijmy od wskazania interesującego nas obszaru - np. wybór "Europa" spowoduje pokazanie tylko tych Źródeł (serwisów), które udostępniają dane dla całej Europy (a nie pokaże Źródeł które potrafią pokazać dane jedynie dla Polski).  <p>W opisie każdego źródła podane jest: <ul><li>informacja o typie danych (pomiarach) jakich możemy z tego źródła oczekiwać, <li>ewentualna uwaga że źródło nie jest sprawdzane podczas pracy w tle (domyślnie: jest), <li>ewentualna uwaga że źródło nie jest wykorzystywane przy porównaniach (domyślnie: jest), <li>przy typie danych (pomiarze) może pojawić się informacja, że pomiar może wygenerować powiadomienia (np. o przekroczeniu norm). </ul> |
+| [[img/Smog-guide-Src-1-basic.jpg]] | Większość źródeł prezentowane jest na tej stronie w następującym układzie: <ol> <li>Nazwa źródła (na ekranie głównym może być prezentowana później w wersji skróconej) <li>Link do informacji o źródle (na serwerze źródła) <li>Włączenie/wyłączenie danego źródła | 
+</ol> |
+| [[img/Smog-guide-Src-2-withAPIkey.jpg]] |  Niektóre źródła wymagają uzyskania tzw. API key. <ol> <li>Pole do wpisania API key <li>Link prowadzący do strony pozwalającej uzyskać taki API key </ol> Niektóre źródła, które będą omówione oddzielnie, pozwalają na dokładniejsze konfigurowanie.
 |
 
 | Serwisy według zasięgu:
