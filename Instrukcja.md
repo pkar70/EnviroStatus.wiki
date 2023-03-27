@@ -69,7 +69,6 @@ Serwisy według zasięgu:
 		<li>ostrzeżenia pogodowe dla danej lokalizacji (upał, mróz, wiatr, opad, burza, trąba powietrzna)
 		<li>informacje o najbliższej burzy i liczbie wyładowań atmosferycznych w promieniu 30 km
 	</ul>
-<li><a href='http://obas.pl/'>Ośrodek Badania Alergenów Środowiskowych</a>, pokazujący aktualne i prognozowane stężenia pyłku roślin (np. brzozy, topoli, bylicy itd.). Wykorzystywany w powiadamianiu.
 <li>opisany wyżej <a href='http://monitor.pogodynka.pl/'>Instytut Meteorologii i Gospodarki Wodnej</a> dane hydrologiczne;
 <li>opisany wyżej Instytut Meteorologii i Gospodarki Wodnej dane meteorologiczne;
 
